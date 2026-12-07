@@ -1,9 +1,9 @@
 [
   {
-    "name": "PaperMod",
-    "url": "https://adityatelange.github.io/hugo-PaperMod/",
-    "desc": "一个做得很干净的 Hugo 主题站，适合看信息结构。",
-    "tag": "Hugo"
+    "name": "Hugo Docs",
+    "url": "https://gohugo.io/documentation/",
+    "desc": "官方文档，后面你扩功能基本都会回来查它。",
+    "tag": "Docs"
   },
   {
     "name": "CSS-Tricks",
