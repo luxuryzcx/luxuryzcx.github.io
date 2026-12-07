@@ -6,12 +6,6 @@
     "tag": "Hugo"
   },
   {
-    "name": "Hugo Docs",
-    "url": "https://gohugo.io/documentation/",
-    "desc": "官方文档，后面你扩功能基本都会回来查它。",
-    "tag": "Docs"
-  },
-  {
     "name": "CSS-Tricks",
     "url": "https://css-tricks.com/",
     "desc": "做布局和细节打磨时很实用。",
